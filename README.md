@@ -1,0 +1,1 @@
+This repository contains a six-slide presentation on Generative AI created as part of my PPT generator project. It provides an overview of Generative AI concepts and applications in a clear and simple format.
